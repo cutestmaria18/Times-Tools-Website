@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Time Tools</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="container-for-all">
+      <div id="container-for-tools">
+        <button class="tool-btn active" id="clock-btn">
+          <svg><use href="assets/icons/clock.svg"></use></svg>
+          <h3>Clock</h3>
+        </button>
+        <button class="tool-btn" id="alarm-btn">
+          <svg><use href="assets/icons/alarm.svg"></use></svg>
+          <h3>Alarm</h3>
+        </button>
+        <button class="tool-btn" id="stopwatch-btn">
+          <svg><use href="assets/icons/stopwatch.svg"></use></svg>
+          <h3>Stopwatch</h3>
+        </button>
+        <button class="tool-btn" id="timer-btn">
+          <svg><use href="assets/icons/timer.svg"></use></svg>
+          <h3>Timer</h3>
+        </button>
+        <span id="line-span"></span>
+      </div>
+      <div id="container-for-tool-content"></div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

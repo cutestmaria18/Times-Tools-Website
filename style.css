@@ -1,0 +1,170 @@
+/* GEBERAL CSS RULES */
+
+html,
+button,
+input {
+  font-family: cursive;
+}
+
+svg {
+  width: 32px;
+  height: 32px;
+  padding: 5px;
+}
+
+input {
+  width: 150px;
+  padding: 10px;
+  margin: 10px;
+  border: 2px solid black;
+}
+
+input:focus {
+  outline: 2px solid blue;
+  border: 2px solid transparent;
+}
+
+/* TIME TOOLS CSS RULES */
+
+#container-for-all {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#container-for-tools {
+  display: flex;
+  position: relative;
+}
+
+.tool-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: none;
+  background-color: white;
+  padding: 10px;
+  margin: 15px;
+  width: 100px;
+  transition: all 0.3s ease;
+}
+
+.tool-btn h3 {
+  margin: 0;
+  width: fit-content;
+}
+
+.active {
+  color: rgb(47, 47, 255);
+}
+
+.tool-btn:not(.active):hover {
+  filter: brightness(80%);
+  cursor: pointer;
+}
+
+.tool-btn:not(.active) {
+  opacity: 0.6;
+}
+
+.tool-btn:not(.active):active {
+  transform: scale(0.9);
+}
+
+#line-span {
+  position: absolute;
+  bottom: 0;
+  left: 35px;
+  width: 50px;
+  height: 4px;
+  background-color: rgb(47, 47, 255);
+  margin: 5px;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+#container-for-tool-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.time-p {
+  font-size: 3em;
+  margin-bottom: 0;
+}
+
+div:has(.play-and-pause-and-stop-btn) {
+  display: flex;
+}
+
+.play-and-pause-and-stop-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+  margin: 5px;
+  border: none;
+  color: blue;
+  background-color: white;
+  transition: all 0.3s ease;
+}
+
+.play-and-pause-and-stop-btn:not([disabled]):hover {
+  filter: brightness(80%);
+  cursor: pointer;
+}
+
+.play-and-pause-and-stop-btn:not([disabled]):active {
+  transform: scale(0.9);
+}
+
+.play-and-pause-and-stop-btn[disabled] {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.timer-minutes {
+  padding: 10px;
+  margin: 10px;
+  border: 2px solid black;
+  background-color: white;
+  transition: all 0.3s ease;
+}
+
+.timer-minutes:hover {
+  filter: brightness(80%);
+  cursor: pointer;
+}
+
+.timer-minutes:active {
+  transform: scale(0.9);
+}
+
+/* RESPONSIVE GESIGN */
+
+@media (max-width: 600px) {
+  .tool-btn {
+    width: 25%;
+    padding: 5px;
+    margin: 10px;
+  }
+  .tool-btn h3 {
+    font-size: 1.1em;
+  }
+  svg {
+    width: 26px;
+    height: 26px;
+  }
+  #line-span {
+    left: 7px;
+  }
+  .time-p {
+    font-size: 2em;
+  }
+  .timer-minutes {
+    margin: 5px;
+  }
+}
